@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>معتز عامر عبد الفتاح | Moataz Amer Abdelfattah — Portfolio</title>
+  <meta name="description" content="معتز عامر عبد الفتاح — طالب حاسب آلي وتكنولوجيا التعليم بجامعة الأزهر بالقاهرة، مهتم بالأمن السيبراني والدفاع الشبكي ومسار Junior SOC Analyst." />
+
+  <!-- Open Graph Tags (استبدل SITE_URL و SHARE_IMAGE_URL برابط موقعك وصورة المشاركة) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="معتز عامر عبد الفتاح | Moataz Amer Abdelfattah — Portfolio" />
+  <meta property="og:description" content="Computer Science & Educational Technology student focused on Cybersecurity, Networking, and Junior SOC Analyst / Blue Team track." />
+  <meta property="og:url" content="https://mtzamr783-web.github.io/" />
+  <link rel="canonical" href="https://mtzamr783-web.github.io/" />
+  <meta property="og:image" content="https://mtzamr783-web.github.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://mtzamr783-web.github.io/og-image.png" />
+
+  <!-- SVG Favicon (حرف M باللون المميز #FF6A2B) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23101214'/%3E%3Cpath d='M14 48V16h7l11 19 11-19h7v32h-6.5V27.5L34.5 41h-5L20.5 27.5V48H14z' fill='%23FF6A2B'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-main: #101214;
+      --text-main: #EDEBE6;
+      --accent: #FF6A2B;
+      --border-line: #2A2E33;
+      --radius-sm: 6px;
+      --radius-md: 8px;
+      --transition: 0.2s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Cairo', 'Inter', sans-serif;
+      line-height: 1.75;
+      overflow-x: clip;
+      min-height: 100vh;
+    }
+
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'Cairo', sans-serif;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg-main);
+      border-bottom: 1px solid var(--border-line);
+    }
+
+    .nav-container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-width: 0;
+    }
+
+    .brand {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      min-width: 0;
+    }
+
+    .nav-btn {
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0.35rem 0;
+      position: relative;
+      transition: color var(--transition);
+    }
+
+    .nav-btn:hover,
+    .nav-btn.active {
+      color: var(--accent);
+    }
+
+    .nav-btn.active::after {
+      content: "";
+      position: absolute;
+      bottom: -2px;
+      inset-inline-start: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--accent);
+    }
+
+    .lang-toggle {
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      color: var(--text-main);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: border-color var(--transition), color var(--transition);
+      flex-shrink: 0;
+    }
+
+    .lang-toggle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      min-width: 0;
+    }
+
+    .page-section {
+      display: none;
+      min-width: 0;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3rem 0 3.5rem;
+      border-bottom: 1px solid var(--border-line);
+      display: grid;
+      grid-template-columns: 1.08fr 1.02fr;
+      gap: 2.5rem;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-width: 0;
+    }
+
+    .role-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      color: var(--text-main);
+      padding: 0.38rem 0.95rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      max-width: 100%;
+    }
+
+    .role-pill span.dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .name-wrapper {
+      margin-bottom: 1.25rem;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .name-ar {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+      margin-bottom: 0.35rem;
+      overflow-wrap: anywhere;
+    }
+
+    .name-en {
+      font-size: clamp(1.75rem, 3.4vw, 2.45rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--accent);
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      display: inline-block;
+      letter-spacing: -0.3px;
+      overflow-wrap: anywhere;
+    }
+
+    .hero-summary {
+      font-size: 1.05rem;
+      color: var(--text-main);
+      max-width: 600px;
+      margin-bottom: 2rem;
+      overflow-wrap: anywhere;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      max-width: 100%;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--bg-main);
+      border: 1px solid var(--accent);
+      padding: 0.75rem 1.65rem;
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: opacity var(--transition);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      border: 1px solid var(--border-line);
+      padding: 0.75rem 1.65rem;
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color var(--transition), color var(--transition);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Interactive ASCII Portrait */
+    .portrait-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-width: 100%;
+    }
+
+    .portrait-borderless {
+      position: relative;
+      width: 450px;
+      height: 450px;
+      max-width: 100%;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      user-select: none;
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 56%, transparent 98%);
+      mask-image: radial-gradient(circle at 50% 50%, #000 56%, transparent 98%);
+    }
+
+    #portraitCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .portrait-upload-btn {
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.78rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      margin-top: 0.6rem;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .portrait-upload-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Section Blocks */
+    .section-block {
+      padding: 3.5rem 0;
+      border-bottom: 1px solid var(--border-line);
+      min-width: 0;
+    }
+
+    .section-block:last-child {
+      border-bottom: none;
+      padding-bottom: 4rem;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-bar {
+      width: 4px;
+      height: 26px;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    /* Flat 2-Column Editorial Section */
+    .editorial-ledger {
+      display: grid;
+      grid-template-columns: 0.85fr 1.35fr;
+      gap: 2.5rem;
+      align-items: start;
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      min-width: 0;
+    }
+
+    .ledger-intro {
+      padding-inline-end: 0.75rem;
+      min-width: 0;
+    }
+
+    .ledger-headline {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.45;
+      margin-bottom: 0.8rem;
+      overflow-wrap: anywhere;
+    }
+
+    .ledger-caption {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .ledger-entries {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .ledger-row {
+      padding: 1.25rem 1rem;
+      border-bottom: 1px solid var(--border-line);
+      border-radius: var(--radius-sm);
+      min-width: 0;
+    }
+
+    .ledger-row:first-child {
+      padding-top: 0.25rem;
+    }
+
+    .ledger-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0.25rem;
+    }
+
+    .row-top {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .row-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-sm);
+      flex-shrink: 0;
+    }
+
+    .row-title {
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .row-text {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+
+    .studied-highlights {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.6rem 1.2rem;
+      margin-top: 0.8rem;
+      min-width: 0;
+    }
+
+    .studied-highlights li {
+      position: relative;
+      padding-inline-start: 1.15rem;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+
+    .studied-highlights li::before {
+      content: "▸";
+      position: absolute;
+      inset-inline-start: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .highlight-tag {
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    /* Merged Study & Technical Skills Matrix */
+    .skills-matrix {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      min-width: 0;
+    }
+
+    .pillar-panel {
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      min-width: 0;
+    }
+
+    .pillar-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-line);
+    }
+
+    .pillar-title {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .pillar-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .capability-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .capability-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.75rem 1rem;
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      border-inline-start: 3px solid var(--accent);
+      border-radius: var(--radius-sm);
+      min-width: 0;
+    }
+
+    .cap-main {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .cap-name {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-main);
+      overflow-wrap: anywhere;
+    }
+
+    .cap-sub {
+      font-size: 0.82rem;
+      color: var(--text-main);
+      overflow-wrap: anywhere;
+    }
+
+    .cap-badge { direction: ltr; unicode-bidi: isolate;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Page 2: Projects (Unchanged) */
+    .placeholder-section {
+      padding: 5.5rem 0;
+      text-align: center;
+    }
+
+    .placeholder-card {
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 3.5rem 2rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .placeholder-card h2 {
+      font-size: 1.55rem;
+      color: var(--text-main);
+      margin-bottom: 0.9rem;
+    }
+
+    .placeholder-card p {
+      color: var(--text-main);
+      margin-bottom: 1.75rem;
+    }
+
+    /* Page 3: Contact */
+    .modern-contact-wrap {
+      padding: 3rem 0 4rem;
+      min-width: 0;
+    }
+
+    .modern-header-row {
+      margin-bottom: 2rem;
+    }
+
+    .modern-title {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .modern-sub {
+      color: var(--text-main);
+      font-size: 1.02rem;
+      line-height: 1.85;
+      max-width: 640px;
+    }
+
+    .stacked-full-blocks {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      min-width: 0;
+    }
+
+    .glass-luminous-card {
+      width: 100%;
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 1.85rem;
+      min-width: 0;
+    }
+
+    .luminous-card-title {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .paired-channels-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem;
+      min-width: 0;
+    }
+
+    .channel-tile {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      color: var(--text-main);
+      transition: border-color var(--transition);
+      min-width: 0;
+    }
+
+    .channel-tile:hover {
+      border-color: var(--accent);
+    }
+
+    .channel-link-main {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      text-decoration: none;
+      color: var(--text-main);
+      min-width: 0;
+      flex: 1;
+    }
+
+    .channel-link-main:hover .channel-name {
+      color: var(--accent);
+    }
+
+    .channel-name {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--text-main);
+      transition: color var(--transition);
+    }
+
+    .channel-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--text-main);
+      direction: ltr;
+      align-self: flex-start;
+      overflow-wrap: anywhere;
+    }
+
+    .channel-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    .tile-copy-btn {
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: border-color var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .tile-copy-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .tile-copy-btn.copied {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg-main);
+    }
+
+    .channel-arrow {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .modern-form-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      min-width: 0;
+    }
+
+    .modern-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+      min-width: 0;
+    }
+
+    .modern-field label {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .modern-input,
+    .modern-textarea {
+      width: 100%;
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-sm);
+      padding: 0.78rem 1rem;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.96rem;
+      transition: border-color var(--transition);
+      min-width: 0;
+    }
+
+    .modern-input:focus,
+    .modern-textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .modern-textarea {
+      min-height: 115px;
+      resize: vertical;
+    }
+
+    .modern-feedback {
+      margin-top: 0.85rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent);
+      min-height: 1.3rem;
+      overflow-wrap: anywhere;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-line);
+      padding: 2rem;
+      text-align: center;
+      color: var(--text-main);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 2.5rem 0;
+      }
+      .editorial-ledger {
+        grid-template-columns: 1fr;
+        padding: 1.4rem;
+        gap: 1.5rem;
+      }
+      .ledger-intro {
+        padding-inline-end: 0;
+      }
+      .studied-highlights {
+        grid-template-columns: 1fr;
+      }
+      .skills-matrix {
+        grid-template-columns: 1fr;
+      }
+      .paired-channels-grid,
+      .modern-form-row {
+        grid-template-columns: 1fr;
+      }
+      .nav-container {
+        padding: 0.9rem 1.25rem;
+      }
+      main {
+        padding: 0 1.25rem;
+      }
+      .nav-links {
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-content .hero-actions { width: 100%; flex-direction: column; }
+      .nav-container { flex-wrap: wrap; }
+      .nav-links { order: 3; width: 100%; justify-content: space-between; }
+      .nav-btn { white-space: nowrap; font-size: .85rem; }
+      .portrait-stage { min-width: 0; }
+      .portrait-borderless { width: min(350px, 100%); height: auto; aspect-ratio: 1; }
+    }
+    .ledger-intro { position: sticky; top: 5.5rem; }
+    .ledger-kicker { display: block; font-family: 'JetBrains Mono', monospace; font-size: .8rem; font-weight: 600; color: var(--accent); margin-bottom: .65rem; }
+    @media (max-width: 960px) { .ledger-intro { position: static; } }
+
+    /* Contact page layout */
+#page-contact .role-pill{display:none}
+#page-contact .modern-title{font-size:clamp(1.9rem,3.5vw,2.5rem);line-height:1.5;margin-bottom:.4rem}
+#page-contact .modern-sub{font-size:.95rem}
+#page-contact .stacked-full-blocks{grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:start}
+#page-contact .glass-luminous-card:first-child{border:0;padding:0}
+#page-contact .glass-luminous-card:first-child .luminous-card-title{display:none}
+#page-contact .paired-channels-grid{display:flex;flex-direction:column;gap:0}
+#page-contact .channel-tile{border:0;border-bottom:1px solid var(--border-line);border-radius:0;padding:1.05rem 0}
+#page-contact .channel-tile:hover{border-bottom-color:var(--accent)}
+#page-contact .channel-name{font-size:1.25rem}
+#page-contact .channel-value{opacity:.55}
+#page-contact .channel-arrow{font-size:1.4rem}
+#page-contact .channel-tile:has(a[href^="mailto"]){order:-1;background:var(--accent);color:var(--bg-main);border-radius:8px;padding:.8rem 1.1rem;margin-bottom:.5rem}
+#page-contact .channel-tile:has(a[href^="mailto"]) .channel-name{font-size:1rem}
+#page-contact .channel-tile:has(a[href^="mailto"]) :is(a,span,button){color:var(--bg-main);opacity:1;border-color:var(--bg-main);background:transparent}
+#page-contact .channel-tile:has(a[href^="mailto"]) .channel-value{font-size:.85rem;font-weight:700}
+#page-contact .modern-form-row{grid-template-columns:1fr;gap:0}
+@media(max-width:960px){#page-contact .stacked-full-blocks{grid-template-columns:1fr;gap:2rem}}
+
+    /* Learning path page */
+    .path-wrap { padding: 3rem 0 4rem; }
+    .path-wrap .modern-sub { margin-bottom: 1.5rem; }
+    .path-list { list-style: none; margin-top: 2.5rem; }
+    .path-item { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; padding: 1.75rem 1.5rem; margin-bottom: 1rem; background: var(--bg-main); border: 1px solid var(--border-line); border-radius: var(--radius-md); }
+    .path-meta { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; }
+    .path-status { font-size: .85rem; font-weight: 700; }
+    .is-now .path-status { background: var(--accent); color: var(--bg-main); padding: 0 .6rem; border-radius: 6px; }
+    .is-next .path-body, .is-next .path-status { opacity: .55; }
+    .path-body { min-width: 0; }
+    .path-body .row-title { font-size: 1.35rem; margin-bottom: .35rem; }
+    .path-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    .path-chip { color: var(--text-main); border: 1px solid var(--border-line); border-radius: 6px; padding: .25rem .7rem; font-size: .8rem; text-decoration: none; overflow-wrap: anywhere; }
+    .path-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .path-folder { color: var(--accent); }
+
+
+    /* Current stage: larger and more prominent, no colour fill */
+    .path-item.is-now { padding: 2.6rem 1.75rem; margin: 1.75rem 0 1.75rem; border-color: rgba(237,235,230,.4); box-shadow: 0 18px 44px rgba(0,0,0,.5); }
+    .path-item.is-now .row-title { font-size: 1.7rem; }
+    .path-item.is-now .row-text { font-size: 1.05rem; }
+
+    /* Live hover on every block */
+    .path-item, .ledger-row, .pillar-panel, .capability-item, .glass-luminous-card, .channel-tile, .path-chip, .highlight-tag, .pillar-tag {
+      transition: transform .25s cubic-bezier(.2,.7,.2,1), border-color .25s ease, background-color .25s ease, box-shadow .25s ease, opacity .25s ease;
+    }
+    .path-item .row-title, .ledger-row .row-title, .cap-name, .luminous-card-title, .pillar-title { transition: color .25s ease; }
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      .path-item:hover { transform: translateY(-6px); border-color: var(--accent); background: #15181b; box-shadow: 0 16px 36px rgba(0,0,0,.45); }
+      .path-item.is-now:hover { transform: translateY(-6px) scale(1.01); }
+      .path-item.is-next:hover .path-body, .path-item.is-next:hover .path-status { opacity: 1; }
+      .path-item:hover .row-title, .ledger-row:hover .row-title, .capability-item:hover .cap-name, .glass-luminous-card:hover .luminous-card-title, .pillar-panel:hover > .pillar-header .pillar-title { color: var(--accent); }
+      .ledger-row:hover { transform: translateY(-4px); background: #15181b; border-bottom-color: var(--accent); box-shadow: 0 12px 28px rgba(0,0,0,.4); }
+      .pillar-panel:hover { transform: translateY(-5px); border-color: var(--accent); background: #15181b; box-shadow: 0 16px 36px rgba(0,0,0,.45); }
+      .capability-item:hover { transform: translateX(6px); border-color: var(--accent); background: #15181b; }
+      [dir="rtl"] .capability-item:hover { transform: translateX(-6px); }
+      .glass-luminous-card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 14px 32px rgba(0,0,0,.4); }
+      .channel-tile:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.4); }
+      .path-chip:hover, .highlight-tag:hover, .pillar-tag:hover { transform: translateY(-2px); border-color: var(--accent); }
+    }
+    @media (max-width: 600px) { .path-item { grid-template-columns: 1fr; gap: .9rem; padding: 1.4rem 1.1rem; } .path-item.is-now { padding: 1.9rem 1.2rem; } .path-item.is-now .row-title { font-size: 1.4rem; } .path-meta { flex-direction: row; align-items: center; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand" onclick="switchPage('home', event)">
+        <span class="brand-dot"></span>
+        <span>MOATAZ.SEC</span>
+      </a>
+
+      <nav class="nav-links">
+        <button class="nav-btn active" data-page="home" onclick="switchPage('home', event)" data-i18n="navHome">الرئيسية ونبذة عني</button>
+        <button class="nav-btn" data-page="projects" onclick="switchPage('projects', event)" data-i18n="navProjects">المشاريع والمسار</button>
+        <button class="nav-btn" data-page="contact" onclick="switchPage('contact', event)" data-i18n="navContact">التواصل</button>
+      </nav>
+
+      <button class="lang-toggle" id="langBtn" onclick="toggleLanguage()">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE 1: HOME & ABOUT -->
+    <section id="page-home" class="page-section active">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-content">
+          <div class="role-pill">
+            <span class="dot"></span>
+            <span data-i18n="roleText">Junior SOC Analyst Track • Blue Team</span>
+          </div>
+
+          <div class="name-wrapper">
+            <h1 class="name-ar">معتز عامر عبد الفتاح</h1>
+            <div class="name-en">Moataz Amer Abdelfattah</div>
+          </div>
+
+          <p class="hero-summary" data-i18n="heroSummary">
+            طالب حاسب آلي وتكنولوجيا التعليم بجامعة الأزهر بالقاهرة، مهتم بمجال الأمن السيبراني والدفاع الشبكي، وأعمل على تطوير مهاراتي العملية للانطلاق كـ Junior SOC Analyst.
+          </p>
+
+          <div class="hero-actions">
+            <a href="Moataz-Amer-CV.pdf" download target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="ctaCv">تحميل CV</a>
+            <button class="btn-secondary" onclick="switchPage('projects', event)" data-i18n="ctaProjects">استعرض المشاريع والمسار</button>
+            <button class="btn-secondary" onclick="switchPage('contact', event)" data-i18n="ctaContact">تواصل معي</button>
+          </div>
+        </div>
+
+        <!-- Interactive ASCII Portrait -->
+        <div class="portrait-stage">
+          <div class="portrait-borderless" id="portraitFrame" title="Click to toggle pixel / real view">
+            <canvas id="portraitCanvas" width="450" height="450"></canvas>
+          </div>
+          <input type="file" id="photoInput" accept="image/*" style="display:none" />
+          <button type="button" class="portrait-upload-btn" id="devUploadBtn" onclick="document.getElementById('photoInput').click()" data-i18n="changePhotoBtn">اختيار صورة من جهازك</button>
+        </div>
+      </div>
+
+      <!-- About Me -->
+      <div class="section-block">
+        <div class="section-head">
+          <span class="section-bar"></span>
+          <h2 class="section-title" data-i18n="aboutTitle">نبذة عني</h2>
+        </div>
+
+        <div class="editorial-ledger">
+          <div class="ledger-intro">
+            <span class="ledger-kicker">// PROFILE OVERVIEW</span>
+            <h3 class="ledger-headline" data-i18n="ledgerHeadline">مسار متدرج يجمع بين الأساس البرمجي القوي والدفاع السيبراني</h3>
+            <p class="ledger-caption" data-i18n="ledgerCaption">
+              أبني خطوتي المهنية بمنهجية واضحة تبدأ من دراسة أساسيات البرمجة وهياكل البيانات والخوارزميات بـ C++&lrm;، مروراً بـ Python والشبكات، وصولاً إلى تحليل البلاغات والتهديدات ضمن فريق الدفاع الأزرق.
+            </p>
+          </div>
+
+          <div class="ledger-entries">
+            <div class="ledger-row">
+              <div class="row-top">
+                <span class="row-num">01</span>
+                <h3 class="row-title" data-i18n="step1Title">الدراسة الأكاديمية</h3>
+              </div>
+              <p class="row-text" data-i18n="step1Text">
+                طالب في <span class="highlight-tag">جامعة الأزهر بالقاهرة</span>، كلية التربية — شعبة المكتبات والمعلومات وتكنولوجيا التعليم (انتظام)، تخصص <span class="highlight-tag">حاسب آلي</span>.
+              </p>
+            </div>
+
+            <div class="ledger-row">
+              <div class="row-top">
+                <span class="row-num">02</span>
+                <h3 class="row-title" data-i18n="step2Title">ما تم دراسته</h3>
+              </div>
+              <p class="row-text" data-i18n="step2Intro">
+                بنيت تسلسلاً عملياً متكاملاً يبدأ من دراسة لغة <span class="highlight-tag">C++&lrm;</span> في كافة الأساسيات والمنطق البرمجي، ثم الانتقال إلى <span class="highlight-tag">Python</span>، فالشبكات والأساسيات الأمنية:
+              </p>
+              <ul class="studied-highlights">
+                <li data-i18n="studiedItem1"><span class="highlight-tag">أساسيات البرمجة وتنفيذ الدوال</span></li>
+                <li data-i18n="studiedItem2"><span class="highlight-tag">البرمجة كائنية التوجيه (OOP)</span></li>
+                <li data-i18n="studiedItem3"><span class="highlight-tag">حل المشكلات (Problem Solving)</span></li>
+                <li data-i18n="studiedItem4"><span class="highlight-tag">هياكل البيانات والخوارزميات</span></li>
+                <li data-i18n="studiedItem5">تنفيذ <span class="highlight-tag">مشاريع بلغة C++&lrm;</span> وتعلم أساسياتها</li>
+                <li data-i18n="studiedItem6">دراسة <span class="highlight-tag">أساسيات لغة Python</span> وتنفيذ مشاريع بها</li>
+                <li data-i18n="studiedItem7">إتمام منهج الشبكات <span class="highlight-tag">CompTIA Network+</span> بالكامل</li>
+                <li data-i18n="studiedItem8">إتمام <span class="highlight-tag">Pre-Security</span> والوصول حالياً إلى <span class="highlight-tag">Security 101</span></li>
+              </ul>
+            </div>
+
+            <div class="ledger-row">
+              <div class="row-top">
+                <span class="row-num">03</span>
+                <h3 class="row-title" data-i18n="step3Title">ما أدرسه وأسعى إليه حالياً</h3>
+              </div>
+              <p class="row-text" data-i18n="step3Text">
+                أواصل حالياً دراسة مسار <span class="highlight-tag">Security 101</span> على TryHackMe، وأركز على <span class="highlight-tag">SOC Analysis &amp; Threat Monitoring</span> ضمن <span class="highlight-tag">Blue Team</span> وتطوير لغتي الإنجليزية لأكون جاهزاً للعمل كـ <span class="highlight-tag">Junior SOC Analyst</span>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Merged Section: Technical Skills -->
+      <div class="section-block">
+        <div class="section-head">
+          <span class="section-bar"></span>
+          <h2 class="section-title" data-i18n="skillsTitle">المهارات التقنية</h2>
+        </div>
+
+        <div class="skills-matrix">
+          <div class="pillar-panel">
+            <div class="pillar-header">
+              <h3 class="pillar-title" data-i18n="track1Title">الأمن السيبراني والشبكات</h3>
+              <span class="pillar-tag">BLUE TEAM</span>
+            </div>
+
+            <div class="capability-list">
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">TryHackMe: Security 101</span>
+                  <span class="cap-sub" data-i18n="capSec101Sub">تطبيق عملي مستمر في الدفاع والتحقيق الأساسي</span>
+                </div>
+                <span class="cap-badge">ACTIVE</span>
+              </div>
+
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">TryHackMe: Pre-Security</span>
+                  <span class="cap-sub" data-i18n="capPreSecSub">أساسيات عمل الويب والشبكات والأنظمة</span>
+                </div>
+                <span class="cap-badge">COMPLETED</span>
+              </div>
+
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">CompTIA Network+ Curriculum</span>
+                  <span class="cap-sub" data-i18n="capCcnaSub">التوجيه، التبديل، البروتوكولات، وعناوين الشبكات</span>
+                </div>
+                <span class="cap-badge">COMPLETED</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillar-panel">
+            <div class="pillar-header">
+              <h3 class="pillar-title" data-i18n="track2Title">البرمجة والمنطق</h3>
+              <span class="pillar-tag">CODE</span>
+            </div>
+
+            <div class="capability-list">
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">C++ Fundamentals, Functions &amp; Projects</span>
+                  <span class="cap-sub" data-i18n="capCppSub">أساسيات البرمجة وتنفيذ الدوال والمشاريع بـ C++&lrm;</span>
+                </div>
+                <span class="cap-badge">C++</span>
+              </div>
+
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">Object-Oriented Programming (OOP)</span>
+                  <span class="cap-sub" data-i18n="capOopSub">بناء الأنظمة والكائنات</span>
+                </div>
+                <span class="cap-badge">OOP</span>
+              </div>
+
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">Data Structures, Algorithms &amp; Problem Solving</span>
+                  <span class="cap-sub" data-i18n="capDsSub">هياكل البيانات، الخوارزميات، وحل المشكلات</span>
+                </div>
+                <span class="cap-badge">ALGORITHMS</span>
+              </div>
+
+              <div class="capability-item">
+                <div class="cap-main">
+                  <span class="cap-name">Python Fundamentals</span>
+                  <span class="cap-sub" data-i18n="capPySub">أساسيات لغة بايثون بعد دراسة أساسيات C++&lrm;</span>
+                </div>
+                <span class="cap-badge">PYTHON</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PAGE 2: PROJECTS -->
+    <section id="page-projects" class="page-section">
+      <div class="path-wrap">
+        <h2 class="modern-title" data-i18n="pathTitle">مسار التعلم</h2>
+        <p class="modern-sub" data-i18n="pathSub">كل مرحلة درستها موثقة على GitHub. اضغط على أي ملف لتطّلع عليه.</p>
+        <a class="btn-primary" href="https://github.com/mtzamr783-web/cybersecurity-roadmap" target="_blank" rel="noopener noreferrer" data-i18n="pathRepo">المستودع كاملاً على GitHub</a>
+        <ol class="path-list">
+          <li class="path-item is-done">
+            <div class="path-meta"><span class="row-num">01</span><span class="path-status" data-i18n="stDone">مكتملة</span></div>
+            <div class="path-body">
+              <h3 class="row-title" data-i18n="path01Title">البرمجة (C++&lrm; و Python&lrm;)</h3>
+              <p class="row-text" data-i18n="path01Text">ملفات PDF فيها الأكواد والملخصات: الأساسيات، الدوال، OOP، هياكل البيانات، حل المشكلات، ومشاريع C++&lrm; و Python.</p>
+              <div class="path-links"><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/basics.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">C++ Basics</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/functions-implementation.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">Functions</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/oop-course.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">OOP</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/Data%20Structure.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">Data Structures</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/problem-solving.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">Problem Solving</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/c%2B%2B-projects.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">C++ Projects</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/python-course-and-projects.pdf" target="_blank" rel="noopener noreferrer" dir="ltr">Python & Projects</a><a class="path-chip path-folder" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/1-Programming" target="_blank" rel="noopener noreferrer" dir="ltr">1-Programming ↗</a></div>
+            </div>
+          </li>
+          <li class="path-item is-done">
+            <div class="path-meta"><span class="row-num">02</span><span class="path-status" data-i18n="stDone">مكتملة</span></div>
+            <div class="path-body">
+              <h3 class="row-title" data-i18n="path02Title">الشبكات (CompTIA Network+&lrm;)</h3>
+              <p class="row-text" data-i18n="path02Text">درس تمهيدي و23 موضوعاً موثقة: OSI و TCP/IP و Subnetting و Routing و IPv6، وصولاً إلى التهديدات واستكشاف الأعطال.</p>
+              <div class="path-links"><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/2-Network-Plus/README.md" target="_blank" rel="noopener noreferrer" dir="ltr">Index</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/2-Network-Plus/00-Lesson_Crash_Course.md" target="_blank" rel="noopener noreferrer" dir="ltr">Crash Course</a><a class="path-chip path-folder" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/2-Network-Plus" target="_blank" rel="noopener noreferrer" dir="ltr">2-Network-Plus ↗</a></div>
+            </div>
+          </li>
+          <li class="path-item is-done">
+            <div class="path-meta"><span class="row-num">03</span><span class="path-status" data-i18n="stDone">مكتملة</span></div>
+            <div class="path-body">
+              <h3 class="row-title" data-i18n="path03Title">TryHackMe: Pre-Security</h3>
+              <p class="row-text" data-i18n="path03Text">سبع وحدات، لكل وحدة ملف ملاحظات.</p>
+              <div class="path-links"><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/1-Introduction-to-Cyber-Security.md" target="_blank" rel="noopener noreferrer" dir="ltr">Intro to Cyber Security</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/2-Computer-Fundamentals.md" target="_blank" rel="noopener noreferrer" dir="ltr">Computer Fundamentals</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/3-Operating-Systems-Basics.md" target="_blank" rel="noopener noreferrer" dir="ltr">Operating Systems</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/4-Software-Basics.md" target="_blank" rel="noopener noreferrer" dir="ltr">Software Basics</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/5-Network-Fundamentals.md" target="_blank" rel="noopener noreferrer" dir="ltr">Networking</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/6-How-The-Web-Works.md" target="_blank" rel="noopener noreferrer" dir="ltr">How the Web Works</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/7-Attacks-and-Defenses.md" target="_blank" rel="noopener noreferrer" dir="ltr">Attacks & Defenses</a><a class="path-chip path-folder" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/3-Pre-Security-Path" target="_blank" rel="noopener noreferrer" dir="ltr">3-Pre-Security-Path ↗</a></div>
+            </div>
+          </li>
+          <li class="path-item is-now">
+            <div class="path-meta"><span class="row-num">04</span><span class="path-status" data-i18n="stNow">حالياً</span></div>
+            <div class="path-body">
+              <h3 class="row-title" data-i18n="path04Title">TryHackMe: Cyber Security 101</h3>
+              <p class="row-text" data-i18n="path04Text">المرحلة الحالية، وتُضاف الملاحظات أولاً بأول.</p>
+              <div class="path-links"><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/4-Cyber-Security-101/01-Linux-Fundamentals.md" target="_blank" rel="noopener noreferrer" dir="ltr">Linux Fundamentals</a><a class="path-chip" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/4-Cyber-Security-101/02-Windows-and-AD-Fundamentals.md" target="_blank" rel="noopener noreferrer" dir="ltr">Windows & AD</a><a class="path-chip path-folder" href="https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/4-Cyber-Security-101" target="_blank" rel="noopener noreferrer" dir="ltr">4-Cyber-Security-101 ↗</a></div>
+            </div>
+          </li>
+          <li class="path-item is-next">
+            <div class="path-meta"><span class="row-num">05</span><span class="path-status" data-i18n="stNext">الخطوة القادمة</span></div>
+            <div class="path-body">
+              <h3 class="row-title" data-i18n="path05Title">تحليل SOC</h3>
+              <p class="row-text" data-i18n="path05Text">بعد إنهاء الأساسيات: تحليلات وتقارير ومشاريع تُضاف هنا.</p>
+              <div class="path-links"></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PAGE 3: CONTACT -->
+    <section id="page-contact" class="page-section">
+      <div class="modern-contact-wrap">
+
+        <div class="modern-header-row">
+          <div>
+            <div class="role-pill">
+              <span class="dot"></span>
+              <span>CONNECT • SOC &amp; BLUE TEAM</span>
+            </div>
+            <h2 class="modern-title"><span data-i18n="contactTitle">تواصل معي</span></h2>
+            <p class="modern-sub" data-i18n="contactSubtitle">
+              متاح للتواصل المباشر حول فرص Junior SOC Analyst والدفاع السيبراني، أو مشاركة المشاريع والخبرات التقنية.
+            </p>
+          </div>
+        </div>
+
+        <div class="stacked-full-blocks">
+
+          <!-- Block 1: Accounts, Platforms & Direct Contact -->
+          <div class="glass-luminous-card">
+            <h3 class="luminous-card-title">
+              <span data-i18n="platformsTitle">الحسابات والمنصات</span>
+            </h3>
+
+            <div class="paired-channels-grid">
+              <!-- LinkedIn -->
+              <div class="channel-tile">
+                <a href="https://www.linkedin.com/in/moataz-amer-539a02332/" target="_blank" rel="noopener noreferrer" class="channel-link-main">
+                  <span class="channel-name">LinkedIn</span>
+                  <span class="channel-value">linkedin.com/in/moataz-amer</span>
+                </a>
+                <div class="channel-actions">
+                  <a href="https://www.linkedin.com/in/moataz-amer-539a02332/" target="_blank" rel="noopener noreferrer" class="channel-arrow">↗</a>
+                </div>
+              </div>
+
+              <!-- GitHub -->
+              <div class="channel-tile">
+                <a href="https://github.com/mtzamr783-web" target="_blank" rel="noopener noreferrer" class="channel-link-main">
+                  <span class="channel-name">GitHub</span>
+                  <span class="channel-value">github.com/mtzamr783-web</span>
+                </a>
+                <div class="channel-actions">
+                  <a href="https://github.com/mtzamr783-web" target="_blank" rel="noopener noreferrer" class="channel-arrow">↗</a>
+                </div>
+              </div>
+
+              <!-- TryHackMe -->
+              <div class="channel-tile">
+                <a href="https://tryhackme.com/p/mtzamr783" target="_blank" rel="noopener noreferrer" class="channel-link-main">
+                  <span class="channel-name">TryHackMe</span>
+                  <span class="channel-value">tryhackme.com/p/mtzamr783</span>
+                </a>
+                <div class="channel-actions">
+                  <a href="https://tryhackme.com/p/mtzamr783" target="_blank" rel="noopener noreferrer" class="channel-arrow">↗</a>
+                </div>
+              </div>
+
+              <!-- Facebook -->
+              <div class="channel-tile">
+                <a href="https://www.facebook.com/share/18ncit8a3c/" target="_blank" rel="noopener noreferrer" class="channel-link-main">
+                  <span class="channel-name">Facebook</span>
+                  <span class="channel-value">facebook.com/share/18ncit8a3c</span>
+                </a>
+                <div class="channel-actions">
+                  <a href="https://www.facebook.com/share/18ncit8a3c/" target="_blank" rel="noopener noreferrer" class="channel-arrow">↗</a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="channel-tile">
+                <a href="mailto:mtzamr783@gmail.com" class="channel-link-main">
+                  <span class="channel-name" data-i18n="emailLabel">البريد الإلكتروني</span>
+                  <span class="channel-value">mtzamr783@gmail.com</span>
+                </a>
+                <div class="channel-actions">
+                  <button type="button" class="tile-copy-btn" onclick="copyText('mtzamr783@gmail.com', this)" data-i18n="copyBtn">نسخ</button>
+                  <a href="mailto:mtzamr783@gmail.com" class="channel-arrow">↗</a>
+                </div>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="channel-tile">
+                <a href="https://wa.me/201110197867" target="_blank" rel="noopener noreferrer" class="channel-link-main">
+                  <span class="channel-name" data-i18n="whatsappLabel">واتساب</span>
+                  <span class="channel-value">01110197867</span>
+                </a>
+                <div class="channel-actions">
+                  <button type="button" class="tile-copy-btn" onclick="copyText('01110197867', this)" data-i18n="copyBtn">نسخ</button>
+                  <a href="https://wa.me/201110197867" target="_blank" rel="noopener noreferrer" class="channel-arrow">↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Block 2: Direct Message Form -->
+          <div class="glass-luminous-card">
+            <h3 class="luminous-card-title">
+              <span data-i18n="formTitle">إرسال رسالة مباشرة</span>
+            </h3>
+
+            <form id="contactForm" onsubmit="handleContactSubmit(event)">
+              <div class="modern-form-row">
+                <div class="modern-field">
+                  <label for="senderName" data-i18n="formNameLabel">الاسم</label>
+                  <input type="text" id="senderName" name="name" class="modern-input" required data-i18n-placeholder="formNamePh" placeholder="اكتب اسمك" />
+                </div>
+                <div class="modern-field">
+                  <label for="senderEmail" data-i18n="formEmailLabel">البريد الإلكتروني</label>
+                  <input type="email" id="senderEmail" name="email" class="modern-input" required data-i18n-placeholder="formEmailPh" placeholder="name@example.com" />
+                </div>
+              </div>
+
+              <div class="modern-field">
+                <label for="senderMessage" data-i18n="formMessageLabel">الرسالة</label>
+                <textarea id="senderMessage" name="message" class="modern-textarea" required data-i18n-placeholder="formMessagePh" placeholder="اكتب رسالتك هنا..."></textarea>
+              </div>
+
+              <div class="hero-actions">
+                <button type="submit" class="btn-primary" data-i18n="formSubmitBtn">إرسال الرسالة</button>
+                <button type="button" class="btn-secondary" onclick="copyComposedMessage()" data-i18n="formCopyBtn">نسخ الرسالة</button>
+              </div>
+
+              <div class="modern-feedback" id="formFeedback"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 معتز عامر عبد الفتاح | Moataz Amer Abdelfattah</p>
+  </footer>
+
+  <script>
+    const FORMSPREE_ID = "xwlbvqad";
+    const VALID_PAGES = ["home", "projects", "contact"];
+
+    // ==========================================
+    // 1. Preview-Only Photo Upload Button Visibility
+    // ==========================================
+    (function initPreviewUploadVisibility() {
+      const devUploadBtn = document.getElementById("devUploadBtn");
+      if (!devUploadBtn) return;
+
+      const isFileProtocol = window.location.protocol === "file:";
+      const isLocalhost = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+      const hasPreviewParam = new URLSearchParams(window.location.search).get("preview") === "1";
+
+      if (!(isFileProtocol || isLocalhost || hasPreviewParam)) {
+        devUploadBtn.style.display = "none";
+      }
+    })();
+
+    // ==========================================
+    // 2. Circular Pixel / ASCII Interactive Portrait
+    // ==========================================
+    const pCanvas = document.getElementById("portraitCanvas");
+    const pCtx = pCanvas.getContext("2d");
+    const pFrame = document.getElementById("portraitFrame");
+    const photoInput = document.getElementById("photoInput");
+
+    const photoLayer = document.createElement("canvas");
+    photoLayer.width = pCanvas.width;
+    photoLayer.height = pCanvas.height;
+    const photoCtx = photoLayer.getContext("2d");
+
+    const asciiLayer = document.createElement("canvas");
+    asciiLayer.width = pCanvas.width;
+    asciiLayer.height = pCanvas.height;
+    const asciiCtx = asciiLayer.getContext("2d");
+
+    const CELL_SIZE = 7;
+    const REVEAL_RADIUS = 110;
+    const ASCII_CHARS = [" ", ".", ":", "-", "/", "*", "0", "1", "#", "@"];
+
+    let isFullPhotoMode = false;
+    let pMouse = { x: -999, y: -999, targetX: -999, targetY: -999, active: false };
+    let portraitImg = new Image();
+    let layersReady = false;
+
+    function togglePortraitMode() {
+      isFullPhotoMode = !isFullPhotoMode;
+    }
+
+    function buildPortraitLayers(img) {
+      const w = pCanvas.width;
+      const h = pCanvas.height;
+      const cx = w / 2;
+      const cy = h / 2;
+      const radius = Math.min(w, h) / 2;
+
+      photoCtx.clearRect(0, 0, w, h);
+      photoCtx.save();
+      photoCtx.beginPath();
+      photoCtx.arc(cx, cy, radius, 0, Math.PI * 2);
+      photoCtx.clip();
+
+      const imgRatio = img.width / img.height;
+      const canvasRatio = w / h;
+      let drawW, drawH, offsetX, offsetY;
+      if (imgRatio > canvasRatio) {
+        drawH = h;
+        drawW = img.width * (h / img.height);
+        offsetX = (w - drawW) / 2;
+        offsetY = 0;
+      } else {
+        drawW = w;
+        drawH = img.height * (w / img.width);
+        offsetX = 0;
+        offsetY = (h - drawH) / 2;
+      }
+      photoCtx.drawImage(img, offsetX, offsetY, drawW, drawH);
+      photoCtx.restore();
+
+      const imgData = photoCtx.getImageData(0, 0, w, h).data;
+      asciiCtx.clearRect(0, 0, w, h);
+      asciiCtx.save();
+      asciiCtx.beginPath();
+      asciiCtx.arc(cx, cy, radius, 0, Math.PI * 2);
+      asciiCtx.clip();
+
+      asciiCtx.font = `700 ${CELL_SIZE}px "JetBrains Mono", monospace`;
+      asciiCtx.textAlign = "center";
+      asciiCtx.textBaseline = "middle";
+
+      for (let y = 0; y < h; y += CELL_SIZE) {
+        for (let x = 0; x < w; x += CELL_SIZE) {
+          const px = Math.min(w - 1, Math.floor(x + CELL_SIZE / 2));
+          const py = Math.min(h - 1, Math.floor(y + CELL_SIZE / 2));
+          const distFromCenter = Math.hypot(px - cx, py - cy);
+          if (distFromCenter > radius) continue;
+
+          const idx = (py * w + px) * 4;
+          const r = imgData[idx];
+          const g = imgData[idx + 1];
+          const b = imgData[idx + 2];
+          const a = imgData[idx + 3] / 255;
+
+          if (a < 0.1) continue;
+
+          const luma = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+          const radialFactor = 1 - Math.pow(distFromCenter / radius, 2.5) * 0.45;
+          const weight = Math.max(0.18, Math.pow(luma, 1.25)) * radialFactor;
+
+          const charIndex = Math.min(
+            ASCII_CHARS.length - 1,
+            Math.max(1, Math.floor(weight * ASCII_CHARS.length))
+          );
+          const ch = ASCII_CHARS[charIndex];
+
+          const alpha = Math.min(0.95, 0.25 + weight * 0.75);
+          asciiCtx.fillStyle = `rgba(237, 235, 230, ${alpha})`;
+          asciiCtx.fillText(ch, x + CELL_SIZE / 2, y + CELL_SIZE / 2);
+        }
+      }
+
+      asciiCtx.restore();
+      layersReady = true;
+    }
+
+    portraitImg.src = "moataz.jpg";
+    portraitImg.onload = () => {
+      buildPortraitLayers(portraitImg);
+    };
+    portraitImg.onerror = () => {
+      const off = document.createElement("canvas");
+      off.width = 450;
+      off.height = 450;
+      const octx = off.getContext("2d");
+      octx.fillStyle = "#101214";
+      octx.fillRect(0, 0, 450, 450);
+
+      octx.fillStyle = "#EDEBE6";
+      octx.beginPath();
+      octx.ellipse(225, 140, 52, 62, 0, 0, Math.PI * 2);
+      octx.fill();
+
+      octx.beginPath();
+      octx.moveTo(202, 196);
+      octx.lineTo(248, 196);
+      octx.lineTo(262, 235);
+      octx.quadraticCurveTo(350, 258, 368, 445);
+      octx.lineTo(82, 445);
+      octx.quadraticCurveTo(100, 258, 188, 235);
+      octx.closePath();
+      octx.fill();
+
+      portraitImg.src = off.toDataURL();
+    };
+
+    photoInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        layersReady = false;
+        portraitImg.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    pFrame.addEventListener("click", togglePortraitMode);
+
+    pFrame.addEventListener("mousemove", (e) => {
+      const rect = pCanvas.getBoundingClientRect();
+      pMouse.targetX = (e.clientX - rect.left) * (pCanvas.width / rect.width);
+      pMouse.targetY = (e.clientY - rect.top) * (pCanvas.height / rect.height);
+      pMouse.active = true;
+    });
+
+    pFrame.addEventListener("mouseleave", () => {
+      pMouse.active = false;
+    });
+
+    function renderPortrait() {
+      const w = pCanvas.width;
+      const h = pCanvas.height;
+      const cx = w / 2;
+      const cy = h / 2;
+      const radius = Math.min(w, h) / 2;
+
+      if (pMouse.active) {
+        if (pMouse.x < -500) {
+          pMouse.x = pMouse.targetX;
+          pMouse.y = pMouse.targetY;
+        } else {
+          pMouse.x += (pMouse.targetX - pMouse.x) * 0.22;
+          pMouse.y += (pMouse.targetY - pMouse.y) * 0.22;
+        }
+      } else {
+        pMouse.x = -999;
+        pMouse.y = -999;
+      }
+
+      pCtx.clearRect(0, 0, w, h);
+
+      if (layersReady) {
+        pCtx.save();
+        pCtx.beginPath();
+        pCtx.arc(cx, cy, radius, 0, Math.PI * 2);
+        pCtx.clip();
+
+        const baseLayer = isFullPhotoMode ? photoLayer : asciiLayer;
+        const hoverLayer = isFullPhotoMode ? asciiLayer : photoLayer;
+
+        pCtx.drawImage(baseLayer, 0, 0);
+
+        if (pMouse.active) {
+          pCtx.save();
+          pCtx.beginPath();
+          pCtx.arc(pMouse.x, pMouse.y, REVEAL_RADIUS, 0, Math.PI * 2);
+          pCtx.clip();
+
+          if (isFullPhotoMode) {
+            pCtx.fillStyle = "#101214";
+            pCtx.fillRect(pMouse.x - REVEAL_RADIUS, pMouse.y - REVEAL_RADIUS, REVEAL_RADIUS * 2, REVEAL_RADIUS * 2);
+          }
+
+          pCtx.drawImage(hoverLayer, 0, 0);
+          pCtx.restore();
+        }
+
+        pCtx.restore();
+      }
+
+      requestAnimationFrame(renderPortrait);
+    }
+
+    renderPortrait();
+
+    // ==========================================
+    // 3. Contact Helpers (Copy & Formspree / Mailto)
+    // ==========================================
+    function copyText(text, btnEl) {
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btnEl.textContent;
+        btnEl.textContent = currentLang === "ar" ? "تم النسخ ✓" : "Copied ✓";
+        btnEl.classList.add("copied");
+        setTimeout(() => {
+          btnEl.textContent = original;
+          btnEl.classList.remove("copied");
+        }, 1800);
+      });
+    }
+
+    function buildComposedBody() {
+      const name = document.getElementById("senderName").value.trim();
+      const email = document.getElementById("senderEmail").value.trim();
+      const message = document.getElementById("senderMessage").value.trim();
+      return `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    }
+
+    async function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById("senderName").value.trim();
+      const email = document.getElementById("senderEmail").value.trim();
+      const message = document.getElementById("senderMessage").value.trim();
+      const fb = document.getElementById("formFeedback");
+
+      if (!FORMSPREE_ID) {
+        const subject = encodeURIComponent(`Portfolio Message from ${name || "Visitor"}`);
+        const body = encodeURIComponent(buildComposedBody());
+        window.location.href = `mailto:mtzamr783@gmail.com?subject=${subject}&body=${body}`;
+        fb.textContent = currentLang === "ar"
+          ? "تم تجهيز الرسالة وفتح تطبيق البريد (mtzamr783@gmail.com)."
+          : "Message prepared and opened in your mail client (mtzamr783@gmail.com).";
+        return;
+      }
+
+      try {
+        const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify({ name, email, message })
+        });
+
+        if (res.ok) {
+          fb.textContent = currentLang === "ar"
+            ? "تم إرسال رسالتك بنجاح."
+            : "Your message has been sent successfully.";
+          document.getElementById("contactForm").reset();
+        } else {
+          fb.textContent = currentLang === "ar"
+            ? "تعذر إرسال الرسالة، حاول مرة أخرى."
+            : "Could not send your message. Please try again.";
+        }
+      } catch (err) {
+        fb.textContent = currentLang === "ar"
+          ? "حدث خطأ في الاتصال أثناء إرسال الرسالة."
+          : "A network error occurred while sending your message.";
+      }
+    }
+
+    function copyComposedMessage() {
+      const msg = document.getElementById("senderMessage").value.trim();
+      const fb = document.getElementById("formFeedback");
+      if (!msg) {
+        fb.textContent = currentLang === "ar" ? "اكتب نص الرسالة أولاً لنسخه." : "Please write a message first.";
+        return;
+      }
+      navigator.clipboard.writeText(buildComposedBody()).then(() => {
+        fb.textContent = currentLang === "ar" ? "تم نسخ نص الرسالة ✓" : "Message copied ✓";
+      });
+    }
+
+    // ==========================================
+    // 4. Translations, Persistence & Hash Routing
+    // ==========================================
+    const translations = {
+      ar: {
+        stDone: "مكتملة",
+        path01Title: "البرمجة (C++&lrm; و Python&lrm;)",
+        path01Text: "ملفات PDF فيها الأكواد والملخصات: الأساسيات، الدوال، OOP، هياكل البيانات، حل المشكلات، ومشاريع C++&lrm; و Python.",
+        path02Title: "الشبكات (CompTIA Network+&lrm;)",
+        path02Text: "درس تمهيدي و23 موضوعاً موثقة: OSI و TCP/IP و Subnetting و Routing و IPv6، وصولاً إلى التهديدات واستكشاف الأعطال.",
+        path03Title: "TryHackMe: Pre-Security",
+        path03Text: "سبع وحدات، لكل وحدة ملف ملاحظات.",
+        stNow: "حالياً",
+        path04Title: "TryHackMe: Cyber Security 101",
+        path04Text: "المرحلة الحالية، وتُضاف الملاحظات أولاً بأول.",
+        stNext: "الخطوة القادمة",
+        path05Title: "تحليل SOC",
+        path05Text: "بعد إنهاء الأساسيات: تحليلات وتقارير ومشاريع تُضاف هنا.",
+        pathTitle: "مسار التعلم",
+        pathSub: "كل مرحلة درستها موثقة على GitHub. اضغط على أي ملف لتطّلع عليه.",
+        pathRepo: "المستودع كاملاً على GitHub",
+        navHome: "الرئيسية ونبذة عني",
+        navProjects: "المشاريع والمسار",
+        navContact: "التواصل",
+        roleText: "Junior SOC Analyst Track • Blue Team",
+        heroSummary: "طالب حاسب آلي وتكنولوجيا التعليم بجامعة الأزهر بالقاهرة، مهتم بمجال الأمن السيبراني والدفاع الشبكي، وأعمل على تطوير مهاراتي العملية للانطلاق كـ Junior SOC Analyst.",
+        ctaCv: "تحميل CV",
+        ctaProjects: "استعرض المشاريع والمسار",
+        ctaContact: "تواصل معي",
+        changePhotoBtn: "اختيار صورة من جهازك",
+        aboutTitle: "نبذة عني",
+        ledgerHeadline: "مسار متدرج يجمع بين الأساس البرمجي القوي والدفاع السيبراني",
+        ledgerCaption: "أبني خطوتي المهنية بمنهجية واضحة تبدأ من دراسة أساسيات البرمجة وهياكل البيانات والخوارزميات بـ C++&lrm;، مروراً بـ Python والشبكات، وصولاً إلى تحليل البلاغات والتهديدات ضمن فريق الدفاع الأزرق.",
+        step1Title: "الدراسة الأكاديمية",
+        step1Text: "طالب في <span class='highlight-tag'>جامعة الأزهر بالقاهرة</span>، كلية التربية — شعبة المكتبات والمعلومات وتكنولوجيا التعليم (انتظام)، تخصص <span class='highlight-tag'>حاسب آلي</span>.",
+        step2Title: "ما تم دراسته",
+        step2Intro: "بنيت تسلسلاً عملياً متكاملاً يبدأ من دراسة لغة <span class='highlight-tag'>C++&lrm;</span> في كافة الأساسيات والمنطق البرمجي، ثم الانتقال إلى <span class='highlight-tag'>Python</span>، فالشبكات والأساسيات الأمنية:",
+        studiedItem1: "<span class='highlight-tag'>أساسيات البرمجة وتنفيذ الدوال</span>",
+        studiedItem2: "<span class='highlight-tag'>البرمجة كائنية التوجيه (OOP)</span>",
+        studiedItem3: "<span class='highlight-tag'>حل المشكلات (Problem Solving)</span>",
+        studiedItem4: "<span class='highlight-tag'>هياكل البيانات والخوارزميات</span>",
+        studiedItem5: "تنفيذ <span class='highlight-tag'>مشاريع بلغة C++&lrm;</span> وتعلم أساسياتها",
+        studiedItem6: "دراسة <span class='highlight-tag'>أساسيات لغة Python</span> وتنفيذ مشاريع بها",
+        studiedItem7: "إتمام منهج الشبكات <span class='highlight-tag'>CompTIA Network+</span> بالكامل",
+        studiedItem8: "إتمام <span class='highlight-tag'>Pre-Security</span> والوصول حالياً إلى <span class='highlight-tag'>Security 101</span>",
+        step3Title: "ما أدرسه وأسعى إليه حالياً",
+        step3Text: "أواصل حالياً دراسة مسار <span class='highlight-tag'>Security 101</span> على TryHackMe، وأركز على <span class='highlight-tag'>SOC Analysis &amp; Threat Monitoring</span> ضمن <span class='highlight-tag'>Blue Team</span> وتطوير لغتي الإنجليزية لأكون جاهزاً للعمل كـ <span class='highlight-tag'>Junior SOC Analyst</span>.",
+        skillsTitle: "المهارات التقنية",
+        track1Title: "الأمن السيبراني والشبكات",
+        track2Title: "البرمجة والمنطق",
+        capSec101Sub: "تطبيق عملي مستمر في الدفاع والتحقيق الأساسي",
+        capPreSecSub: "أساسيات عمل الويب والشبكات والأنظمة",
+        capCcnaSub: "التوجيه، التبديل، البروتوكولات، وعناوين الشبكات",
+        capCppSub: "أساسيات البرمجة وتنفيذ الدوال والمشاريع بـ C++&lrm;",
+        capOopSub: "بناء الأنظمة والكائنات",
+        capDsSub: "هياكل البيانات، الخوارزميات، وحل المشكلات",
+        capPySub: "أساسيات لغة بايثون بعد دراسة أساسيات C++&lrm;",
+        contactTitle: "تواصل معي",
+        contactSubtitle: "متاح للتواصل المباشر حول فرص Junior SOC Analyst والدفاع السيبراني، أو مشاركة المشاريع والخبرات التقنية.",
+        copyBtn: "نسخ",
+        platformsTitle: "الحسابات والمنصات",
+        whatsappLabel: "واتساب",
+        emailLabel: "البريد الإلكتروني",
+        formTitle: "إرسال رسالة مباشرة",
+        formNameLabel: "الاسم",
+        formNamePh: "اكتب اسمك",
+        formEmailLabel: "البريد الإلكتروني",
+        formEmailPh: "name@example.com",
+        formMessageLabel: "الرسالة",
+        formMessagePh: "اكتب رسالتك هنا...",
+        formSubmitBtn: "إرسال الرسالة",
+        formCopyBtn: "نسخ الرسالة"
+      },
+      en: {
+        stDone: "Completed",
+        path01Title: "Programming (C++ & Python)",
+        path01Text: "PDF notes with code: basics, functions, OOP, data structures, problem solving, and C++ and Python projects.",
+        path02Title: "Networking (CompTIA Network+)",
+        path02Text: "A crash course plus 23 documented topics: OSI, TCP/IP, subnetting, routing and IPv6, through to threats and troubleshooting.",
+        path03Title: "TryHackMe: Pre-Security",
+        path03Text: "Seven modules, one notes file for each.",
+        stNow: "In progress",
+        path04Title: "TryHackMe: Cyber Security 101",
+        path04Text: "My current stage. Notes are added as I go.",
+        stNext: "Next",
+        path05Title: "SOC Analysis",
+        path05Text: "After the fundamentals: analyses, reports and projects will be added here.",
+        pathTitle: "Learning Path",
+        pathSub: "Every stage is documented on GitHub. Open any file to see it.",
+        pathRepo: "Full repository on GitHub",
+        navHome: "Home & About",
+        navProjects: "Projects & Path",
+        navContact: "Contact",
+        roleText: "Junior SOC Analyst Track • Blue Team",
+        heroSummary: "Computer Science & Educational Technology student at Al-Azhar University in Cairo, focused on Cybersecurity and Network Defense, preparing for a Junior SOC Analyst role.",
+        ctaCv: "Download CV",
+        ctaProjects: "Explore Projects & Path",
+        ctaContact: "Contact Me",
+        changePhotoBtn: "Choose Photo from Device",
+        aboutTitle: "About Me",
+        ledgerHeadline: "A structured journey connecting programming foundations with cyber defense",
+        ledgerCaption: "Building my path step by step from studying programming fundamentals, data structures, and algorithms in C++, through Python and networking, into alert triage and threats on the Blue Team.",
+        step1Title: "Academic Background",
+        step1Text: "Student at <span class='highlight-tag'>Al-Azhar University in Cairo</span>, Faculty of Education — Department of Libraries, Information & Educational Technology, majoring in <span class='highlight-tag'>Computer Science</span>.",
+        step2Title: "What Has Been Studied",
+        step2Intro: "Built a clear technical progression starting with <span class='highlight-tag'>C++</span> across core logic and problem solving, followed by <span class='highlight-tag'>Python</span>, networking, and security fundamentals:",
+        studiedItem1: "<span class='highlight-tag'>Programming Fundamentals & Functions</span>",
+        studiedItem2: "<span class='highlight-tag'>Object-Oriented Programming (OOP)</span>",
+        studiedItem3: "<span class='highlight-tag'>Problem Solving</span>",
+        studiedItem4: "<span class='highlight-tag'>Data Structures & Algorithms</span>",
+        studiedItem5: "Built <span class='highlight-tag'>C++ projects</span> & learned <span class='highlight-tag'>C++</span> fundamentals",
+        studiedItem6: "Studied <span class='highlight-tag'>Python basics</span> &amp; built projects with it",
+        studiedItem7: "Completed the <span class='highlight-tag'>CompTIA Network+</span> networking curriculum",
+        studiedItem8: "Completed <span class='highlight-tag'>Pre-Security</span> & currently on <span class='highlight-tag'>Security 101</span>",
+        step3Title: "Current Focus & Goal",
+        step3Text: "Currently studying the <span class='highlight-tag'>Security 101</span> path on TryHackMe, focusing on <span class='highlight-tag'>SOC Analysis &amp; Threat Monitoring</span> within <span class='highlight-tag'>Blue Team</span> and improving my English to work as a <span class='highlight-tag'>Junior SOC Analyst</span>.",
+        skillsTitle: "Studied Topics & Technical Skills",
+        track1Title: "Cybersecurity & Networking",
+        track2Title: "Programming & Logic",
+        capSec101Sub: "Hands-on defensive security and core investigation labs",
+        capPreSecSub: "Web, networking, and system fundamentals",
+        capCcnaSub: "Routing, switching, protocols, and IP addressing",
+        capCppSub: "Core programming, functions, and projects in C++",
+        capOopSub: "Object-oriented design and classes",
+        capDsSub: "Data structures, algorithms, and problem solving",
+        capPySub: "Python fundamentals after studying C++ basics",
+        contactTitle: "Contact Me",
+        contactSubtitle: "Open to Junior SOC Analyst and Blue Team opportunities, cybersecurity discussions, or sharing technical projects.",
+        copyBtn: "Copy",
+        platformsTitle: "Accounts & Platforms",
+        whatsappLabel: "WhatsApp",
+        emailLabel: "Email",
+        formTitle: "Send a Direct Message",
+        formNameLabel: "Name",
+        formNamePh: "Your name",
+        formEmailLabel: "Email",
+        formEmailPh: "name@example.com",
+        formMessageLabel: "Message",
+        formMessagePh: "Write your message here...",
+        formSubmitBtn: "Send Message",
+        formCopyBtn: "Copy Message"
+      }
+    };
+
+    let currentLang = "ar";
+
+    function applyLanguage(lang) {
+      currentLang = lang === "en" ? "en" : "ar";
+      const htmlEl = document.documentElement;
+      htmlEl.lang = currentLang;
+      htmlEl.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+      document.getElementById("langBtn").textContent = currentLang === "ar" ? "EN" : "عربي";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (translations[currentLang][key]) {
+          el.innerHTML = translations[currentLang][key];
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (translations[currentLang][key]) {
+          el.placeholder = translations[currentLang][key];
+        }
+      });
+
+      try {
+        localStorage.setItem("portfolio_lang", currentLang);
+      } catch (e) {}
+    }
+
+    function toggleLanguage() {
+      applyLanguage(currentLang === "ar" ? "en" : "ar");
+    }
+
+    function getPageFromHash() {
+      const hash = window.location.hash.replace(/^#/, "").toLowerCase();
+      return VALID_PAGES.includes(hash) ? hash : "home";
+    }
+
+    function renderActivePage(pageId) {
+      const targetPage = VALID_PAGES.includes(pageId) ? pageId : "home";
+      document.querySelectorAll(".page-section").forEach((sec) => {
+        sec.classList.remove("active");
+      });
+      document.getElementById("page-" + targetPage).classList.add("active");
+
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-page") === targetPage);
+      });
+    }
+
+    function switchPage(pageId, event) {
+      if (event) event.preventDefault();
+      const targetPage = VALID_PAGES.includes(pageId) ? pageId : "home";
+      if (window.location.hash !== "#" + targetPage) {
+        window.location.hash = "#" + targetPage;
+      }
+      renderActivePage(targetPage);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    window.addEventListener("hashchange", () => {
+      renderActivePage(getPageFromHash());
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      let savedLang = "ar";
+      try {
+        const stored = localStorage.getItem("portfolio_lang");
+        if (stored === "ar" || stored === "en") {
+          savedLang = stored;
+        }
+      } catch (e) {}
+      applyLanguage(savedLang);
+      renderActivePage(getPageFromHash());
+    });
+  
+  // Hide the CV button until Moataz-Amer-CV.pdf is actually uploaded
+  (function(){
+    var cv=document.querySelector('a[href="Moataz-Amer-CV.pdf"]');
+    if(!cv||location.protocol==='file:')return;
+    cv.style.display='none';
+    fetch('Moataz-Amer-CV.pdf',{method:'HEAD'}).then(function(r){if(r.ok)cv.style.display='';}).catch(function(){});
+  })();
+
+</script>
+</body>
+</html>
